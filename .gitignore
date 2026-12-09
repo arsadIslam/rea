@@ -1,0 +1,33 @@
+# --- Do NOT commit copyrighted IDM/Tonec binaries or their verbatim RE dumps ---
+# This repo holds original tooling + research notes only.
+
+# Installers and extracted application payload (copyrighted, commercial)
+*.exe
+*.dll
+*.sys
+*.tlb
+*.chm
+*.cat
+*.crx
+*.xpi
+*.lng
+*.tbi
+*.dat
+idm-extracted/
+mac-app/
+embedded.zip
+idman*.exe
+
+# Ghidra project (embeds the analyzed binary) and raw dumps that reproduce it
+ghidra-project/
+*.rep
+*.gpr
+re-analysis/03_functions.txt
+re-analysis/04_strings.txt
+re-analysis/05_decompiled.c
+re-analysis/install_manifest.txt
+
+# Logs / scratch
+*.log
+_staging_*
+.DS_Store
